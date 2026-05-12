@@ -1,12 +1,31 @@
 {
   "expo": {
-    "name": "financial-wizard",
+    "name": "Financial Wizard",
     "slug": "financial-wizard",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "scheme": "financial-wizard",
+    "plugins": [
+      "expo-router",
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "FinancialWizardWidget",
+              "label": "Financial Wizard Widget",
+              "minWidth": "250dp",
+              "minHeight": "110dp",
+              "description": "Veja o saldo atual na tela inicial",
+              "updatePeriodMillis": 86400000
+            }
+          ]
+        }
+      ]
+    ],
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
@@ -21,10 +40,17 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.gatesindev.financialwizard"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "04cf7a6d-6b62-49b6-b33d-7c374d0f9bfb"
+      }
     }
   }
 }
